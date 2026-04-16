@@ -19,4 +19,9 @@ This is an interactive Excel dashboard created to analyze Swiggy sales data and 
 - Pivot Tables
 - Slicers
 - Data Visualization
-  
+
+## 🎥 Demo Video
+(https://drive.google.com/file/d/1DR7OYs_obGeFTvwXeKtMyMkdTg3UIAu3/view?usp=sharing)
+
+## 📷 Dashboard Preview
+(https://drive.google.com/file/d/1835jAGMOJ3r9sb4HE604CShnhHCXNgcP/view?usp=sharing)
